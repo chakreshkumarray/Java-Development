@@ -1,0 +1,19 @@
+What is work of Project?
+DevPilot is an AI-powered developer assistant that enables users to interact with their GitHub repositories through natural-language conversation. Users sign in with their GitHub account and grant the permissions needed to access their repositories. DevPilot then indexes the repository content, creating a searchable representation of the codebase. Once indexing is complete, users can ask questions about their code, project structure and functionality, and receive relevant, context-aware answers based on their own repositories.
+How it works
+1.	Sign in: The user logs in to the platform using GitHub.
+2.	Authorize: The user grants DevPilot permission to access selected repositories.
+3.	Index: DevPilot processes and indexes the repository's code and files.
+4.	Chat: The user asks questions and receives answers grounded in the indexed code.
+
+Some Required Spring Dependencies
+Spring Web
+Spring data JPA
+PostgreSQL Driver
+OpenAI
+Lombok
+Spring Security
+OAuth2 Client
+
+	Shadcn ai for design  https://ui.shadcn.com/
+
